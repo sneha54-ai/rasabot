@@ -1,0 +1,47 @@
+{
+  "text": {
+    "hello": 7,
+    "hi": 8,
+    "good": 4,
+    "morning": 11,
+    "what": 18,
+    "is": 9,
+    "your": 20,
+    "refund": 14,
+    "policy": 12,
+    "tell": 17,
+    "me": 10,
+    "about": 1,
+    "privacy": 13,
+    "do": 3,
+    "you": 19,
+    "have": 6,
+    "a": 0,
+    "return": 15,
+    "bye": 2,
+    "see": 16,
+    "goodbye": 5
+  },
+  "intent": {
+    "greet": 2,
+    "ask_policy": 0,
+    "goodbye": 1
+  },
+  "response": null,
+  "action_name": {
+    "action_listen": 6,
+    "action_restart": 7,
+    "action_session_start": 9,
+    "action_default_fallback": 4,
+    "action_deactivate_loop": 1,
+    "action_revert_fallback_events": 8,
+    "action_default_ask_affirmation": 2,
+    "action_default_ask_rephrase": 3,
+    "action_two_stage_fallback": 10,
+    "action_unlikely_intent": 11,
+    "action_back": 0,
+    "action_extract_slots": 5
+  },
+  "action_text": null,
+  "intent_response_key": null
+}

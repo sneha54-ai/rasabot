@@ -1,0 +1,51 @@
+{
+  "text": {
+    "hi": 9,
+    "hello": 7,
+    "hey": 8,
+    "good": 6,
+    "morning": 11,
+    "register": 15,
+    "a": 0,
+    "claim": 2,
+    "i": 10,
+    "want": 18,
+    "to": 17,
+    "file": 4,
+    "download": 3,
+    "policy": 13,
+    "my": 12,
+    "get": 5,
+    "stop": 16,
+    "cancel": 1,
+    "quit": 14
+  },
+  "intent": {
+    "greet": 1,
+    "register_claim": 2,
+    "download_policy": 0,
+    "stop": 3
+  },
+  "response": null,
+  "action_name": {
+    "action_listen": 6,
+    "action_restart": 7,
+    "action_session_start": 9,
+    "action_default_fallback": 4,
+    "action_deactivate_loop": 1,
+    "action_revert_fallback_events": 8,
+    "action_default_ask_affirmation": 2,
+    "action_default_ask_rephrase": 3,
+    "action_two_stage_fallback": 12,
+    "action_unlikely_intent": 13,
+    "action_back": 0,
+    "action_extract_slots": 5,
+    "action_submit_claim_form": 10,
+    "action_submit_download_policy_form": 11,
+    "claim_form": 14,
+    "download_policy_form": 15,
+    "utter_greet": 16
+  },
+  "action_text": null,
+  "intent_response_key": null
+}

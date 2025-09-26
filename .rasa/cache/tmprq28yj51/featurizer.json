@@ -1,0 +1,58 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "back": 0,
+        "download_policy": 1,
+        "goodbye": 2,
+        "greet": 3,
+        "nlu_fallback": 4,
+        "out_of_scope": 5,
+        "register_claim": 6,
+        "restart": 7,
+        "session_start": 8
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "utter_claim_registered": 13,
+        "utter_policy_downloaded": 14,
+        "utter_ask_policy_number": 15,
+        "utter_ask_policy_number_download_policy_form": 16,
+        "utter_ask_product": 17,
+        "utter_goodbye": 18,
+        "utter_greet": 19,
+        "claim_form": 20,
+        "download_policy_form": 21
+      },
+      "entities": {
+        "policy_number": 0,
+        "product": 1
+      },
+      "slots": {
+        "policy_number_0": 0,
+        "product_0": 1
+      },
+      "active_loop": {
+        "claim_form": 0,
+        "download_policy_form": 1
+      }
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

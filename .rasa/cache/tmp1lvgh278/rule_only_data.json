@@ -1,0 +1,7 @@
+{
+  "rule_only_slots": [],
+  "rule_only_loops": [
+    "download_policy_form",
+    "claim_registration_form"
+  ]
+}

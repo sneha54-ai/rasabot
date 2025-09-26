@@ -1,0 +1,35 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+
+- intent: register_claim
+  examples: |
+    - register a claim
+    - claim register
+    - I want to register a claim
+    - file a claim
+
+- intent: download_policy
+  examples: |
+    - download policy
+    - I want to download my policy
+    - policy download
+    - get my policy (2434232)[policy_number]
+
+- intent: stop
+  examples: |
+    - stop
+    - cancel
+    - nevermind
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later

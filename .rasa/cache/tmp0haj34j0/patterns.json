@@ -1,0 +1,6 @@
+[
+  {
+    "name": "policy_no",
+    "pattern": "\\d{5,}"
+  }
+]

@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+- rule: Greet
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+
+- rule: Activate claim form
+  steps:
+    - intent: register_claim
+    - action: claim_form
+    - active_loop: claim_form
+
+- rule: Submit claim form
+  condition:
+    - active_loop: claim_form
+  steps:
+    - action: claim_form
+    - active_loop: null
+    - action: action_submit_claim_form
+
+
+- rule: Activate download policy form
+  steps:
+    - intent: download_policy
+    - action: download_policy_form
+    - active_loop: download_policy_form
+
+- rule: Submit download policy form
+  condition:
+    - active_loop: download_policy_form
+  steps:
+    - action: download_policy_form
+    - active_loop: null
+    - action: action_submit_download_policy_form

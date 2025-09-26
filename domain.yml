@@ -1,0 +1,60 @@
+version: "3.1"
+
+intents:
+  - greet
+  - register_claim
+  - download_policy
+  - stop
+  - goodbye
+
+entities:
+  - policy_number
+  - product
+
+slots:
+  policy_number:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: claim_form
+            requested_slot: policy_number
+          - active_loop: download_policy_form
+            requested_slot: policy_number
+
+  product:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: claim_form
+            requested_slot: product
+
+forms:
+  claim_form:
+    required_slots:
+      - policy_number
+      - product
+
+  download_policy_form:
+    required_slots:
+      - policy_number
+
+responses:
+  utter_greet:
+    - text: "Hi! How can I help you today?"
+
+  utter_goodbye:
+    - text: "Goodbye! Have a nice day."
+
+  utter_ask_policy_number:
+    - text: "Please provide your policy number."
+
+  utter_ask_product:
+    - text: "Please provide the product name."
+
+actions:
+  - action_submit_claim_form
+  - action_submit_download_policy_form

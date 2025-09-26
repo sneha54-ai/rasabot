@@ -1,0 +1,51 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "back": 0,
+        "download_policy": 1,
+        "nlu_fallback": 2,
+        "out_of_scope": 3,
+        "provide_policy_no": 4,
+        "provide_product": 5,
+        "register_claim": 6,
+        "restart": 7,
+        "session_start": 8
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "utter_ask_policy_no": 13,
+        "utter_ask_policy_no_for_download": 14,
+        "utter_ask_product": 15,
+        "utter_claim_registered": 16,
+        "utter_policy_downloaded": 17
+      },
+      "entities": {
+        "policy_no": 0,
+        "product_name": 1
+      },
+      "slots": {
+        "policy_no_0": 0,
+        "product_name_0": 1
+      },
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

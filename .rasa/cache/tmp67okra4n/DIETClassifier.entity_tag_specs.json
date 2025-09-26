@@ -1,0 +1,28 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-policy_no",
+      "2": "I-policy_no",
+      "3": "L-policy_no",
+      "4": "U-policy_no",
+      "5": "B-product_name",
+      "6": "I-product_name",
+      "7": "L-product_name",
+      "8": "U-product_name",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-policy_no": 1,
+      "I-policy_no": 2,
+      "L-policy_no": 3,
+      "U-policy_no": 4,
+      "B-product_name": 5,
+      "I-product_name": 6,
+      "L-product_name": 7,
+      "U-product_name": 8,
+      "O": 0
+    },
+    "num_tags": 9
+  }
+]

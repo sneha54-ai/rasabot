@@ -1,0 +1,52 @@
+{
+  "text": {
+    "hello": 7,
+    "hi": 9,
+    "hey": 8,
+    "i": 10,
+    "want": 17,
+    "to": 16,
+    "register": 14,
+    "a": 0,
+    "claim": 2,
+    "my": 12,
+    "insurance": 11,
+    "download": 4,
+    "policy": 13,
+    "get": 5,
+    "document": 3,
+    "bye": 1,
+    "goodbye": 6,
+    "see": 15,
+    "you": 18
+  },
+  "intent": {
+    "greet": 2,
+    "register_claim": 3,
+    "download_policy": 0,
+    "goodbye": 1
+  },
+  "response": null,
+  "action_name": {
+    "action_listen": 6,
+    "action_restart": 7,
+    "action_session_start": 9,
+    "action_default_fallback": 4,
+    "action_deactivate_loop": 1,
+    "action_revert_fallback_events": 8,
+    "action_default_ask_affirmation": 2,
+    "action_default_ask_rephrase": 3,
+    "action_two_stage_fallback": 10,
+    "action_unlikely_intent": 11,
+    "action_back": 0,
+    "action_extract_slots": 5,
+    "claim_form": 12,
+    "download_policy_form": 13,
+    "utter_claim_registered": 14,
+    "utter_goodbye": 15,
+    "utter_greet": 16,
+    "utter_policy_downloaded": 17
+  },
+  "action_text": null,
+  "intent_response_key": null
+}

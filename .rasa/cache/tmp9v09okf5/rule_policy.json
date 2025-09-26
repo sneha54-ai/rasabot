@@ -1,0 +1,32 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"register_claim\"}}]": "claim_form",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"register_claim\"}}, {\"active_loop\": {\"name\": \"claim_form\"}, \"prev_action\": {\"action_name\": \"claim_form\"}, \"user\": {\"intent\": \"register_claim\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"download_policy\"}}]": "download_policy_form",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"download_policy\"}}, {\"active_loop\": {\"name\": \"download_policy_form\"}, \"prev_action\": {\"action_name\": \"download_policy_form\"}, \"user\": {\"intent\": \"download_policy\"}}]": "action_listen",
+      "[{\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"claim_form\"}}]": "utter_claim_registered",
+      "[{\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"claim_form\"}}, {\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"utter_claim_registered\"}}]": "action_listen",
+      "[{\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"download_policy_form\"}}]": "utter_policy_downloaded",
+      "[{\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"download_policy_form\"}}, {\"active_loop\": {\"name\": \"should_not_be_set\"}, \"prev_action\": {\"action_name\": \"utter_policy_downloaded\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [
+      "download_policy_form",
+      "claim_form"
+    ],
+    "rules_for_loop_unhappy_path": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}}, {\"active_loop\": {\"name\": \"claim_form\"}, \"prev_action\": {\"action_name\": \"claim_form\"}, \"user\": {\"intent\": \"register_claim\"}}]": "do_not_predict_loop_action",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}}, {\"active_loop\": {\"name\": \"download_policy_form\"}, \"prev_action\": {\"action_name\": \"download_policy_form\"}, \"user\": {\"intent\": \"download_policy\"}}]": "do_not_predict_loop_action"
+    },
+    "rules_not_in_stories": [
+      "predicting default action with intent restart",
+      "handling active loops and forms - claim_form - action_listen",
+      "handling active loops and forms - claim_form",
+      "handling active loops and forms - download_policy_form - action_listen",
+      "handling active loops and forms - download_policy_form",
+      "predicting default action with intent session_start",
+      "predicting default action with intent back"
+    ]
+  }
+}

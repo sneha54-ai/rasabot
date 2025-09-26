@@ -1,0 +1,29 @@
+version: "3.1"
+
+stories:
+- story: greet user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: register claim - full
+  steps:
+    - intent: register_claim
+    - action: claim_form
+    - active_loop: claim_form
+    - slot_was_set:
+        - policy_number: "123"
+    - slot_was_set:
+        - product: "Car"
+    - active_loop: null
+    - action: action_submit_claim_form
+
+- story: download policy - full
+  steps:
+    - intent: download_policy
+    - action: download_policy_form
+    - active_loop: download_policy_form
+    - slot_was_set:
+        - policy_number: "456"
+    - active_loop: null
+    - action: action_submit_download_policy_form

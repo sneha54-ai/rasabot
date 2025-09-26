@@ -1,0 +1,10 @@
+{
+  "0": "affirm",
+  "1": "claim_register",
+  "2": "deny",
+  "3": "download_policy",
+  "4": "goodbye",
+  "5": "greet",
+  "6": "inform",
+  "7": "stop"
+}
